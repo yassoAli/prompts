@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة البرومبتات — ياسر المهندس</title>
+<meta name="description" content="كل برومبت نزل على قناة ياسر المهندس بنصه الكامل، جاهز للنسخ — برومبتات كتابة وبرومبتات صور.">
+<meta name="theme-color" content="#080b10">
+<style>
+  *{box-sizing:border-box}
+  :root{--bg:#080b10;--card:#111823;--card2:#0d131c;--line:#1e2a38;--txt:#eef3f8;--dim:#93a4b8;--lime:#a3e635;--lime-dark:#7cc31f}
+  html,body{margin:0;padding:0}
+  body{background:radial-gradient(1200px 600px at 80% -10%,#16261f 0%,transparent 60%),radial-gradient(900px 500px at 0% 100%,#131c2b 0%,transparent 55%),var(--bg);
+       color:var(--txt);font-family:"Segoe UI",Tahoma,"Noto Kufi Arabic","Cairo",system-ui,-apple-system,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:900px;margin:0 auto;padding:28px 20px 60px}
+  header{display:flex;align-items:center;gap:12px;margin-bottom:44px}
+  .mark{width:44px;height:44px;border-radius:13px;background:linear-gradient(160deg,var(--lime),#5fa70f);color:#0a1206;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px;letter-spacing:.5px}
+  .brand b{display:block;font-size:17px;line-height:1.2}
+  .brand span{display:block;font-size:12.5px;color:var(--dim)}
+  .hero{text-align:center;margin-bottom:32px}
+  .pill{display:inline-block;border:1px solid var(--line);background:#0e151e;color:var(--dim);font-size:12.5px;padding:6px 14px;border-radius:999px;margin-bottom:18px}
+  h1{font-size:clamp(26px,5vw,38px);line-height:1.35;margin:0 0 12px;font-weight:800;letter-spacing:-.3px}
+  h1 em{color:var(--lime);font-style:normal}
+  .sub{color:var(--dim);font-size:15.5px;max-width:600px;margin:0 auto}
+  .controls{position:sticky;top:0;z-index:5;background:rgba(8,11,16,.92);backdrop-filter:blur(8px);
+            padding:14px 0;margin-bottom:18px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap}
+  .tab{background:#0d141d;border:1px solid var(--line);color:#c9d6e4;border-radius:999px;padding:8px 16px;font-size:14px;font-family:inherit;cursor:pointer}
+  .tab.on{background:linear-gradient(180deg,var(--lime),var(--lime-dark));color:#0a1206;border-color:transparent;font-weight:800}
+  .search{flex:1 1 200px;min-width:160px;background:#0d141d;border:1px solid var(--line);border-radius:12px;padding:10px 14px;
+          color:var(--txt);font-family:inherit;font-size:14.5px;outline:none}
+  .search:focus{border-color:#3d5a24}
+  .count{color:var(--dim);font-size:13px;margin:0 0 16px}
+  .card{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:20px;padding:20px;margin-bottom:16px}
+  .card h2{font-size:18px;margin:0 0 10px;font-weight:800;line-height:1.5}
+  .cat{display:inline-block;font-size:11.5px;color:#0a1206;background:var(--lime);border-radius:999px;padding:2px 10px;margin-inline-start:8px;vertical-align:middle;font-weight:800}
+  .ptext{position:relative;background:#080d13;border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px}
+  .ptext pre{margin:0;white-space:pre-wrap;word-wrap:break-word;font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",system-ui,sans-serif;
+             font-size:15px;line-height:1.9;color:#e6eef7}
+  .ptext[dir="ltr"] pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;line-height:1.75;text-align:left}
+  .copy{position:absolute;top:10px;inset-inline-start:10px;background:#16202c;border:1px solid var(--line);color:#cfe0f0;
+        border-radius:10px;padding:6px 12px;font-size:12.5px;font-family:inherit;cursor:pointer;font-weight:700}
+  .copy:hover{background:#1d2937}
+  .copy.done{background:var(--lime);color:#0a1206;border-color:transparent}
+  .meta{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:12px;font-size:13px;color:var(--dim);align-items:center}
+  .meta a{color:var(--lime);text-decoration:none}
+  .meta a:hover{text-decoration:underline}
+  .note{margin-top:10px;font-size:13px;color:#8fa2b6;background:#0b1219;border:1px dashed var(--line);border-radius:10px;padding:8px 12px}
+  .empty{color:var(--dim);text-align:center;padding:40px 0}
+  .miss{margin-top:36px;border:1px solid var(--line);background:#0d141d;border-radius:18px;padding:22px}
+  .miss h2{margin:0 0 10px;font-size:18px}
+  .miss p,.miss li{color:var(--dim);font-size:14.5px}
+  .miss ul,.miss ol{padding-inline-start:20px;margin:10px 0}
+  footer{margin-top:40px;text-align:center;color:#5f7185;font-size:13px;border-top:1px solid var(--line);padding-top:20px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="mark">YE</div>
+    <div class="brand"><b>ياسر المهندس</b><span>مكتبة البرومبتات</span></div>
+  </header>
+
+  <section class="hero">
+    <span class="pill">29 برومبت · كتابة وصور</span>
+    <h1>كل برومبت نزل على القناة،<br><em>بنصه الكامل وجاهز للنسخ</em></h1>
+    <p class="sub">النصوص منقولة بالحرف من كابشنات الفيديوهات والتعليقات المثبتة — من غير تعديل ولا إعادة صياغة.</p>
+  </section>
+
+  <div class="controls">
+    <div class="tabs" id="tabs">
+      <button class="tab on" data-cat="all">الكل</button>
+      <button class="tab" data-cat="كتابة">كتابة</button>
+      <button class="tab" data-cat="صور">صور</button>
+    </div>
+    <input class="search" id="q" type="search" placeholder="دوّر بكلمة…" aria-label="بحث">
+  </div>
+
+  <p class="count" id="count"></p>
+  <div id="list"></div>
+
+  <section class="miss">
+    <h2>ناقص</h2>
+    <p><b>برومبتات فيسبوك وانستجرام لسه مش مضافة.</b> اللي في المكتبة دي هو اللي اتنشر على قناة يوتيوب، وكل برومبت هنا موثّق من كابشن الفيديو أو من تعليق مثبت.</p>
+    <ul>
+      <li>مفيش ولا برومبت من صفحة فيسبوك («ياسر المهندس») أو انستجرام متوثّق لحد دلوقتي.</li>
+      <li>لينك الشير اللي اتبعت بيرجع صفحة مش متاحة للقراءة الآلية.</li>
+      <li>مفيش في سجل الشغل أي نص برومبت اتنشر على فيسبوك — الموجود خطة البوستات بس، من غير نصوص البرومبتات.</li>
+    </ul>
+    <p>القسم ده يكتمل بواحد من اتنين: لينكات البوستات اللي فيها برومبتات أو النصوص نفسها، أو موافقة على فتح الصفحة من المتصفح الآلي مع معرفة المخاطرة على الحساب الشخصي.</p>
+    <p style="margin-top:14px"><b>كمان مش في المكتبة:</b> برومبتات فيديوهات صفحاتها مش بتتقرأ (لوجو احترافي ببلاش، الرد على شكوى العميل، تلخيص أي فيديو يوتيوب) — نفس البرومبتات موجودة هنا لكن منسوبة لفيديو مانوس اللي نزلت فيه بنصها الكامل. وفيديوهات مش فيها برومبت أصلاً (شورتس تعليمية وأخبار وورشة Higgsfield) مش داخلة.</p>
+  </section>
+
+  <footer>© 2026 ياسر المهندس — كل الحقوق محفوظة.</footer>
+
+</div>
+
+<script>
+const PROMPTS = [{"n": 1, "title": "برومبت خطة منشورات أسبوع من فكرة واحدة", "cat": "كتابة", "src": "وصف الفيديو", "url": "https://youtube.com/shorts/pP6S9NgFlcs", "date": "2026-12-02", "text": "أنت مدير سوشيال ميديا محترف. فكرتي: [اكتب فكرتك هنا]. اعمل لي خطة 7 أيام، ولكل يوم: فكرة المنشور، هوك قوي من سطر واحد، نص المنشور كامل، هاشتاجات مناسبة. اكتب بالعامية المصرية.", "note": "نفس البرومبت موجود كمان في وصف فيديو مانوس: https://www.youtube.com/watch?v=0SnGC46HEEg"}, {"n": 2, "title": "برومبت إيميل مهذب وواضح — نسخة فيديو مانوس", "cat": "كتابة", "src": "وصف الفيديو (فيديو مانوس)", "url": "https://www.youtube.com/watch?v=0SnGC46HEEg", "date": "2026-12-06", "text": "أعد كتابة الإيميل التالي بشكل مهذب وواضح، مع سلام وسبب الطلب وموعد محدد، دون تغيير المعنى: (الصق إيميلك هنا)", "note": ""}, {"n": 3, "title": "برومبت تحسين سطر في السيرة الذاتية — نسخة فيديو مانوس", "cat": "كتابة", "src": "وصف الفيديو (فيديو مانوس)", "url": "https://www.youtube.com/watch?v=0SnGC46HEEg", "date": "2026-12-06", "text": "أنت خبير موارد بشرية وكتابة سير ذاتية. هذا سطر من سيرتي الذاتية: (الصق السطر هنا). أعد كتابته بصيغة إنجاز واضحة تبدأ بفعل قوي، بدون إضافة أي أرقام أو معلومات غير حقيقية، واترك مكان الرقم بين أقواس لأضيفه أنا.", "note": ""}, {"n": 4, "title": "برومبت تحضير لمقابلة شغل — نسخة فيديو مانوس", "cat": "كتابة", "src": "وصف الفيديو (فيديو مانوس)", "url": "https://www.youtube.com/watch?v=0SnGC46HEEg", "date": "2026-12-06", "text": "أنا مقبل على مقابلة شغل لوظيفة (اسم الوظيفة) وخبرتي (خبرتك باختصار). اسألني خمسة أسئلة مقابلة واحدًا تلو الآخر، وانتظر إجابتي على كل سؤال، ثم أعطني رأيك في إجابتي وكيف أحسّنها.", "note": ""}, {"n": 5, "title": "برومبت تحويل فكرة لخطة منشورات أسبوع — نسخة فيديو مانوس", "cat": "كتابة", "src": "وصف الفيديو (فيديو مانوس)", "url": "https://www.youtube.com/watch?v=0SnGC46HEEg", "date": "2026-12-06", "text": "أنت مدير سوشيال ميديا محترف. فكرتي: [اكتب فكرتك هنا]. اعمل لي خطة 7 أيام، ولكل يوم: فكرة المنشور، هوك قوي من سطر واحد، نص المنشور كامل، هاشتاجات مناسبة. اكتب بالعامية المصرية.", "note": "نفس البرومبت نزل تاني لوحده في https://youtube.com/shorts/pP6S9NgFlcs"}, {"n": 6, "title": "برومبت ترجمة رسالة للإنجليزي بنبرة مهنية — نسخة فيديو مانوس", "cat": "كتابة", "src": "وصف الفيديو (فيديو مانوس)", "url": "https://www.youtube.com/watch?v=0SnGC46HEEg", "date": "2026-12-06", "text": "ترجم رسالتي التالية إلى الإنجليزية، واضبط النبرة لتكون مهذبة ومهنية دون تغيير المعنى: (الصق رسالتك هنا)", "note": "نفس البرومبت نزل تاني لوحده في https://youtube.com/shorts/gmSG0D4_AOE"}, {"n": 7, "title": "برومبت تلخيص أي فيديو يوتيوب — نسخة فيديو مانوس", "cat": "كتابة", "src": "وصف الفيديو (فيديو مانوس)", "url": "https://www.youtube.com/watch?v=0SnGC46HEEg", "date": "2026-12-06", "text": "لخّص لي هذا الفيديو: الفكرة الرئيسية في جملة واحدة، ثم أهم 5 نقاط، ثم خلاصة عملية أطبقها. اكتب بالعامية المصرية. الرابط: (الصق رابط الفيديو هنا)", "note": ""}, {"n": 8, "title": "برومبت خطة تعلم 7 أيام — نسخة فيديو مانوس", "cat": "كتابة", "src": "وصف الفيديو (فيديو مانوس)", "url": "https://www.youtube.com/watch?v=0SnGC46HEEg", "date": "2026-12-06", "text": "أنت مدرب تعلم محترف. أريد تعلم: (اكتب الموضوع هنا). وقتي المتاح كل يوم: (اكتب الوقت هنا). اعمل لي خطة 7 أيام، ولكل يوم: هدف واضح، وما أتعلمه، وتمرين صغير أطبقه. اكتب بالعامية المصرية.", "note": "نفس البرومبت نزل تاني لوحده في https://youtube.com/shorts/4jvhW5LPZag"}, {"n": 9, "title": "برومبت رد احترافي على رسالة عميل — نسخة فيديو مانوس", "cat": "كتابة", "src": "وصف الفيديو (فيديو مانوس)", "url": "https://www.youtube.com/watch?v=0SnGC46HEEg", "date": "2026-12-06", "text": "أنت مسؤول خدمة عملاء محترف. هذه رسالة من عميل: (الصق رسالة العميل هنا). اكتب ردا مهذبا وواضحا يعترف بالمشكلة، ويعتذر باختصار، ويقدم حلا أو خطوة تالية محددة. اجعل الرد قصيرا ومحترفا.", "note": ""}, {"n": 10, "title": "برومبت سؤال قبل أي قرار مهم — نسخة فيديو مانوس", "cat": "كتابة", "src": "وصف الفيديو (فيديو مانوس)", "url": "https://www.youtube.com/watch?v=0SnGC46HEEg", "date": "2026-12-06", "text": "أنا أفكر بين خيارين: (الخيار الأول) و(الخيار الثاني). الموقف: (اشرح الموقف في جملتين). اعرض لي مميزات وعيوب كل خيار، والأسئلة التي يجب أن أسأل نفسي عنها، وما الذي قد أكون نسيته. لا تتخذ القرار عني.", "note": ""}, {"n": 11, "title": "برومبت ملخص اجتماع من ملاحظاتك — نسخة فيديو مانوس", "cat": "كتابة", "src": "وصف الفيديو (فيديو مانوس)", "url": "https://www.youtube.com/watch?v=0SnGC46HEEg", "date": "2026-12-06", "text": "أنت مساعد إداري محترف. هذه ملاحظاتي من اجتماع: (الصق ملاحظاتك هنا). اكتب ملخص اجتماع منظم فيه: نبذة من سطرين، القرارات، والمهام مع اسم المسؤول والموعد. لا تضف أي معلومة غير موجودة في الملاحظات.", "note": "نفس البرومبت نزل تاني لوحده في https://youtube.com/shorts/ZAKr3Hhikh8"}, {"n": 12, "title": "برومبت خطة تعلم 7 أيام", "cat": "كتابة", "src": "وصف الفيديو", "url": "https://youtube.com/shorts/4jvhW5LPZag", "date": "2026-12-12", "text": "أنت مدرب تعلم محترف. أريد تعلم: (اكتب الموضوع هنا). وقتي المتاح كل يوم: (اكتب الوقت هنا). اعمل لي خطة 7 أيام، ولكل يوم: هدف واضح، وما أتعلمه، وتمرين صغير أطبقه. اكتب بالعامية المصرية.", "note": "نفس البرومبت موجود كمان في وصف فيديو مانوس: https://www.youtube.com/watch?v=0SnGC46HEEg"}, {"n": 13, "title": "برومبت ملخص اجتماع من ملاحظاتك", "cat": "كتابة", "src": "وصف الفيديو", "url": "https://youtube.com/shorts/ZAKr3Hhikh8", "date": "2026-12-14", "text": "أنت مساعد إداري محترف. هذه ملاحظاتي من اجتماع: (الصق ملاحظاتك هنا). اكتب ملخص اجتماع منظم فيه: نبذة من سطرين، القرارات، والمهام مع اسم المسؤول والموعد. لا تضف أي معلومة غير موجودة في الملاحظات.", "note": "نفس البرومبت موجود كمان في وصف فيديو مانوس: https://www.youtube.com/watch?v=0SnGC46HEEg"}, {"n": 14, "title": "برومبت ترجمة رسالة للإنجليزي بنبرة مهنية", "cat": "كتابة", "src": "وصف الفيديو", "url": "https://youtube.com/shorts/gmSG0D4_AOE", "date": "2026-12-18", "text": "ترجم رسالتي التالية إلى الإنجليزية، واضبط النبرة لتكون مهذبة ومهنية دون تغيير المعنى: (الصق رسالتك هنا)", "note": "نفس البرومبت موجود كمان في وصف فيديو مانوس: https://www.youtube.com/watch?v=0SnGC46HEEg"}, {"n": 15, "title": "برومبت سؤال واحد قبل أي قرار مهم", "cat": "كتابة", "src": "وصف الفيديو", "url": "https://youtube.com/shorts/gUCdoOcn6rk", "date": "2026-12-20 (مجدول)", "text": "أنا أفكر بين خيارين: (الخيار الأول) و(الخيار الثاني). الموقف: (اشرح الموقف في جملتين). اعرض لي مميزات وعيوب كل خيار، والأسئلة التي يجب أن أسأل نفسي عنها، وما الذي قد أكون نسيته. لا تتخذ القرار عني.", "note": "نفس البرومبت موجود كمان في وصف فيديو مانوس: https://www.youtube.com/watch?v=0SnGC46HEEg"}, {"n": 16, "title": "برومبت إيميل مهذب وواضح", "cat": "كتابة", "src": "وصف الفيديو", "url": "https://youtube.com/shorts/timyMYa3qv0", "date": "2026-12-24 (مجدول)", "text": "أعد كتابة الإيميل التالي بشكل مهذب وواضح، مع سلام وسبب الطلب وموعد محدد، دون تغيير المعنى: (الصق إيميلك هنا)", "note": "نفس البرومبت موجود كمان في وصف فيديو مانوس: https://www.youtube.com/watch?v=0SnGC46HEEg"}, {"n": 17, "title": "برومبت تحضير لمقابلة شغل", "cat": "كتابة", "src": "وصف الفيديو", "url": "https://youtube.com/shorts/YJBxydgNVxw", "date": "2026-12-26 (مجدول)", "text": "أنا مقبل على مقابلة شغل لوظيفة (اسم الوظيفة) وخبرتي (خبرتك باختصار). اسألني خمسة أسئلة مقابلة واحدًا تلو الآخر، وانتظر إجابتي على كل سؤال، ثم أعطني رأيك في إجابتي وكيف أحسّنها.", "note": "نفس البرومبت موجود كمان في وصف فيديو مانوس: https://www.youtube.com/watch?v=0SnGC46HEEg"}, {"n": 18, "title": "برومبت بوستر دعائي (إنجليزي)", "cat": "صور", "src": "وصف الفيديو", "url": "https://youtube.com/shorts/fF2B8TkMMJY", "date": "تاريخ غير مؤكد (قبل 10 ديسمبر)", "text": "A professional promotional poster for BUNN COFFEE specialty coffee shop: deep navy background, warm gold accents, a steaming cup of coffee as hero image with dramatic lighting, strong headline \"BUNN COFFEE\" and small line \"NEW SEASON BLEND\", clear hierarchy, modern premium advertising design", "note": ""}, {"n": 19, "title": "برومبت لوجو احترافي (إنجليزي)", "cat": "صور", "src": "وصف الفيديو", "url": "https://youtube.com/shorts/fF2B8TkMMJY", "date": "تاريخ غير مؤكد (قبل 10 ديسمبر)", "text": "A professional modern logo for a specialty coffee shop named BUNN COFFEE: minimal coffee bean mark inside a circle, deep navy and warm gold palette, elegant clean typography reading \"BUNN COFFEE\", centered on a clean off-white background, brand identity quality", "note": ""}, {"n": 20, "title": "برومبت تحسين جودة صورة — نسخة فيديو مانوس", "cat": "صور", "src": "وصف الفيديو (فيديو مانوس)", "url": "https://www.youtube.com/watch?v=0SnGC46HEEg", "date": "2026-12-06", "text": "الصورة دي مثال لصورة جودتها ضعيفة ومليانة نويز. حسّنها: ارفع الدقة والحدة، شيل التشويش، وظبط الألوان والإضاءة. واعرض النتيجة جنب الأصلية للمقارنة.", "note": ""}, {"n": 21, "title": "برومبت تحويل سكتش لصورة واقعية — نسخة فيديو مانوس", "cat": "صور", "src": "وصف الفيديو (فيديو مانوس)", "url": "https://www.youtube.com/watch?v=0SnGC46HEEg", "date": "2026-12-06", "text": "الرسمة دي مثال لسكتش بيت بسيط بالخطوط. حوّلها لصورة واقعية لفيلا حديثة بتصميم معماري مودرن، بإضاءة طبيعية وقت الغروب، مع جاردن حوالين البيت.", "note": ""}, {"n": 22, "title": "برومبت ترميم صورة قديمة — نسخة فيديو مانوس", "cat": "صور", "src": "وصف الفيديو (فيديو مانوس)", "url": "https://www.youtube.com/watch?v=0SnGC46HEEg", "date": "2026-12-06", "text": "الصورة دي مثال لصورة قديمة متضررة. رممها: شيل الخدوش والبقع، حسّن الحدة والتباين، ولوّنها بألوان طبيعية واقعية. وفي الآخر اعرض النتيجة جنب الأصلية للمقارنة.", "note": ""}, {"n": 23, "title": "برومبت تغيير خلفية منتج — نسخة فيديو مانوس", "cat": "صور", "src": "وصف الفيديو (فيديو مانوس)", "url": "https://www.youtube.com/watch?v=0SnGC46HEEg", "date": "2026-12-06", "text": "صورة الفنجان دي مثال لصورة منتج عادية. غيّر الخلفية: حط الفنجان على ترابيزة رخام في كافيه دافي وشيك، بإضاءة ناعمة، مناسبة لإعلان ممول لبراند قهوة. وحافظ على الفنجان نفسه زي ما هو.", "note": ""}, {"n": 24, "title": "برومبت صورة بروفايل بجودة استوديو", "cat": "صور", "src": "التعليق المثبت", "url": "https://youtube.com/shorts/D3JNuaolJAE", "date": "2026-12-09", "text": "عدّل الصورة المرفقة إلى صورة بروفايل احترافية بجودة استوديو.\n\nالشروط:\n- حافظ على ملامح وجهي تمامًا من غير أي تغيير أو تجميل مبالغ فيه\n- الملابس: [الملابس]\n- الخلفية: [الخلفية]\n- إضاءة استوديو ناعمة على الوجه، وحدّة عالية في العينين\n- كادر من الصدر لفوق، وزاوية الكاميرا في مستوى العين، ووجهي مواجه للكاميرا مباشرة وأنظر لها بابتسامة خفيفة\n- ألوان طبيعية للبشرة، وخلفية مموهة بشكل جميل\n- من غير أي كتابة أو شعارات على الصورة", "note": ""}, {"n": 25, "title": "برومبت تحسين صورة بروفايل (إنجليزي)", "cat": "صور", "src": "وصف الفيديو", "url": "https://youtube.com/shorts/nxbstBvswrc", "date": "2026-12-10", "text": "Retouch this portrait into a clean professional profile photo of the same man. Keep his face, beard, hair, expression, scarf and coat exactly the same identity and clothing. Change only: soft even studio-quality lighting on the face, a calm blurred neutral warm-grey background replacing the busy city skyline, natural skin tones, sharp eyes. No text, no added objects, photorealistic.", "note": ""}, {"n": 26, "title": "برومبت صورة مصغرة (Thumbnail) ليوتيوب", "cat": "صور", "src": "التعليق المثبت", "url": "https://youtube.com/shorts/2bAv3ZVmdTI", "date": "2026-12-11", "text": "اعمل لي صورة مصغرة (Thumbnail) ليوتيوب بمقاس 16:9 لفيديو موضوعه: [موضوع الفيديو]. استخدم وجهي من الصورة المرفقة بدون أي تغيير في ملامحي، وخليني على الجانب الأيمن بتعبير وجه قوي ومعبّر عن الموضوع. اكتب على الصورة نص كبير جدًا وواضح بالعربي، من 2 إلى 4 كلمات بس: [النص الكبير]. الخط عريض جدًا بلون أصفر أو أبيض مع حدود غامقة، وكل الكلمات كاملة جوه الإطار. الخلفية: [شكل الخلفية] بألوان قوية ومتباينة، وعنصر بصري واحد بس يعبّر عن الموضوع. إضاءة سينمائية على وجهي، ألوان مشبعة، تركيب بسيط يتفهم من موبايل صغير. بدون أي نصوص تانية أو شعارات.", "note": ""}, {"n": 27, "title": "برومبت صورة منتج كتالوج احترافية", "cat": "صور", "src": "وصف الفيديو", "url": "https://youtube.com/shorts/1G6VHrQd0TQ", "date": "2026-12-12", "text": "حوّل صورة المنتج المرفقة لصورة كتالوج احترافية. احتفظ بالمنتج نفسه من غير أي تغيير في الشكل أو اللون أو اللوجو. ضعه على خلفية بيضاء نظيفة بإضاءة ستوديو ناعمة وظل خفيف تحت المنتج. زاوية أمامية مستقيمة. من غير نصوص أو علامات مائية. المنتج: (اكتب نوع المنتج)", "note": ""}, {"n": 28, "title": "برومبت صورة إعلان لمنتج", "cat": "صور", "src": "وصف الفيديو", "url": "https://youtube.com/shorts/EwDgRvSUCAE", "date": "2026-12-13", "text": "حوّل صورة المنتج المرفقة لصورة إعلان. احتفظ بالمنتج كما هو. ضعه في مشهد حياتي مناسب (اكتب المشهد) بإضاءة دافئة، وأضف عنواناً عربياً قصيراً بخط كبير: (اكتب العنوان). لا تغيّر شكل المنتج.", "note": ""}, {"n": 29, "title": "برومبت ملصق إعلان لفعالية", "cat": "صور", "src": "وصف الفيديو", "url": "https://youtube.com/shorts/Xw5Y_vOwm0A", "date": "2026-12-14", "text": "صمم ملصق إعلان عمودي لفعالية. الاسم: (اسم الفعالية). التاريخ والمكان: (اكتبهم). الأسلوب: عصري، ألوان داكنة مع لون مميز واحد، خط عربي واضح وكبير. ضع الاسم في الأعلى والتاريخ والمكان في الأسفل. لا تضف أي معلومات غير مكتوبة.", "note": ""}];
+
+const AR = /[\u0600-\u06FF]/;
+const listEl = document.getElementById('list');
+const countEl = document.getElementById('count');
+const qEl = document.getElementById('q');
+let cat = 'all';
+
+function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+function render(){
+  const q = qEl.value.trim().toLowerCase();
+  const rows = PROMPTS.filter(p => (cat === 'all' || p.cat === cat) &&
+      (!q || (p.title + ' ' + p.text + ' ' + p.cat).toLowerCase().includes(q)));
+  countEl.textContent = rows.length + ' برومبت';
+  if(!rows.length){ listEl.innerHTML = '<p class="empty">مفيش برومبت بالكلمة دي.</p>'; return; }
+  listEl.innerHTML = rows.map(p => {
+    const rtl = AR.test(p.text);
+    return `<article class="card">
+      <h2>${esc(p.title)}<span class="cat">${esc(p.cat)}</span></h2>
+      <div class="ptext" dir="${rtl?'rtl':'ltr'}">
+        <button class="copy" data-n="${p.n}">انسخ</button>
+        <pre>${esc(p.text)}</pre>
+      </div>
+      <div class="meta">
+        <span>المصدر: ${esc(p.src)}</span>
+        <span>التاريخ: ${esc(p.date)}</span>
+        <a href="${esc(p.url)}" target="_blank" rel="noopener">الفيديو</a>
+      </div>
+      ${p.note ? `<div class="note">${esc(p.note)}</div>` : ''}
+    </article>`;
+  }).join('');
+}
+
+document.getElementById('tabs').addEventListener('click', e => {
+  const b = e.target.closest('.tab'); if(!b) return;
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('on'));
+  b.classList.add('on'); cat = b.dataset.cat; render();
+});
+qEl.addEventListener('input', render);
+
+listEl.addEventListener('click', async e => {
+  const b = e.target.closest('.copy'); if(!b) return;
+  const p = PROMPTS.find(x => String(x.n) === b.dataset.n); if(!p) return;
+  const text = p.text;
+  try{
+    await navigator.clipboard.writeText(text);
+  }catch(err){
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); }catch(e2){}
+    ta.remove();
+  }
+  const old = b.textContent; b.textContent = 'اتنسخ ✓'; b.classList.add('done');
+  setTimeout(() => { b.textContent = old; b.classList.remove('done'); }, 1600);
+});
+
+render();
+</script>
+</body>
+</html>
