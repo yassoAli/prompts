@@ -107,6 +107,13 @@ let cat = 'all';
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
 
+const MONTHS = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+function fmtDate(d){
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d || '');
+  if(!m) return d;
+  return parseInt(m[3],10) + ' ' + MONTHS[parseInt(m[2],10)-1] + ' ' + m[1];
+}
+
 function render(){
   const q = qEl.value.trim().toLowerCase();
   const rows = PROMPTS.filter(p => (cat === 'all' || p.cat === cat) &&
@@ -123,7 +130,7 @@ function render(){
       </div>
       <div class="meta">
         <span>المصدر: ${esc(p.src)}</span>
-        <span>التاريخ: ${esc(p.date)}</span>
+        <span>التاريخ: ${esc(fmtDate(p.date))}</span>
         <a href="${esc(p.url)}" target="_blank" rel="noopener">الفيديو</a>
       </div>
       ${p.note ? `<div class="note">${esc(p.note)}</div>` : ''}
